@@ -37,6 +37,8 @@ Full-stack closed-loop materials R&D suite by **[极智元材 ZetaMat](https://w
 | --- | --- | --- | --- |
 | **[`matsci-crystal-viewer-kit`](https://github.com/ZetaMat-AI/matsci-crystal-viewer-kit)** | [![npm](https://img.shields.io/npm/v/%40zetamat-ai%2Fmatsci-crystal-viewer-kit?style=flat-square)](https://www.npmjs.com/package/@zetamat-ai/matsci-crystal-viewer-kit) | [Storybook ↗](https://zetamat-ai.github.io/matsci-crystal-viewer-kit/) | React & Three.js 3D 晶体结构查看器（单胞、多面体、声子动画、CIF/POSCAR/GLTF 导出） |
 | **[`matsci-plot-kit`](https://github.com/ZetaMat-AI/matsci-plot-kit)** | [![npm](https://img.shields.io/npm/v/%40zetamat-ai%2Fmatsci-plot-kit?style=flat-square)](https://www.npmjs.com/package/@zetamat-ai/matsci-plot-kit) | [Storybook ↗](https://zetamat-ai.github.io/matsci-plot-kit/) | Plotly.js + Three.js 科学图表库（能带/态密度、声子谱、光学谱、多元相图） |
+| **[`matsci-hypergraph-kit`](https://github.com/ZetaMat-AI/matsci-hypergraph-kit)** | [![npm](https://img.shields.io/npm/v/%40zetamat-ai%2Fmatsci-hypergraph-kit?style=flat-square)](https://www.npmjs.com/package/@zetamat-ai/matsci-hypergraph-kit) | [Storybook ↗](https://zetamat-ai.github.io/matsci-hypergraph-kit/) | Sigma.js v4 WebGL2 + Worker 材料知识超图组件（万级节点、7 种 SDF 几何、局部弹性拖拽，兼容 vis-network） |
+| **[`matsci-device-viewer-kit`](https://github.com/ZetaMat-AI/matsci-device-viewer-kit)** | [![npm](https://img.shields.io/npm/v/%40zetamat-ai%2Fmatsci-device-viewer-kit?style=flat-square)](https://www.npmjs.com/package/@zetamat-ai/matsci-device-viewer-kit) | [Storybook ↗](https://zetamat-ai.github.io/matsci-device-viewer-kit/) | React & Three.js 3D 器件叠层结构查看器（钙钛矿光伏、OLED/LED、电极阵列与组分渐变剖面） |
 | **[`matsci-search-periodic-kit`](https://github.com/ZetaMat-AI/matsci-search-periodic-kit)** | [![npm](https://img.shields.io/npm/v/%40zetamat-ai%2Fmatsci-search-periodic-kit?style=flat-square)](https://www.npmjs.com/package/@zetamat-ai/matsci-search-periodic-kit) | [Storybook ↗](https://zetamat-ai.github.io/matsci-search-periodic-kit/) | 交互式周期表与材料搜索组件（化学式、SMILES、Material ID、中英双语主题） |
 
 ### Backend & Engineering (`Go`)
@@ -51,7 +53,7 @@ Full-stack closed-loop materials R&D suite by **[极智元材 ZetaMat](https://w
 ## Roadmap & AI Agent Resources · 开源计划与 Agent 入口
 
 - **Next Up**：持续开源材料与 AI4S 核心算法、高通量计算/仿真 CLI 工具，以及面向科研智能体的标准化 Schema / Skills。
-- **Agent Indexes**：[极智元材 llms.txt](https://www.zetamat-ai.com/llms.txt) ([full](https://www.zetamat-ai.com/llms-full.txt)) · [`matsci-crystal-viewer-kit`](https://zetamat-ai.github.io/matsci-crystal-viewer-kit/llms.txt) ([schema](https://zetamat-ai.github.io/matsci-crystal-viewer-kit/scene-schema.json)) · [`matsci-plot-kit`](https://zetamat-ai.github.io/matsci-plot-kit/llms.txt) ([SKILL.md](https://zetamat-ai.github.io/matsci-plot-kit/SKILL.md))
+- **Agent Indexes**：[极智元材 llms.txt](https://www.zetamat-ai.com/llms.txt) ([full](https://www.zetamat-ai.com/llms-full.txt)) · [`matsci-crystal-viewer-kit`](https://zetamat-ai.github.io/matsci-crystal-viewer-kit/llms.txt) ([schema](https://zetamat-ai.github.io/matsci-crystal-viewer-kit/scene-schema.json)) · [`matsci-plot-kit`](https://zetamat-ai.github.io/matsci-plot-kit/llms.txt) ([SKILL.md](https://zetamat-ai.github.io/matsci-plot-kit/SKILL.md)) · [`matsci-hypergraph-kit`](https://zetamat-ai.github.io/matsci-hypergraph-kit/llms.txt) · [`matsci-device-viewer-kit`](https://zetamat-ai.github.io/matsci-device-viewer-kit/llms.txt)
 
 ---
 
